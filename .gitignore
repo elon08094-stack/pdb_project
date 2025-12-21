@@ -1,0 +1,28 @@
+# ======================
+# Jupyter
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# Data files (large, reproducible)
+# ======================
+data/
+*.pdb
+*.cif
+*.mmcif
+*.fasta
+
+# ======================
+# Logs & temp files
+# ======================
+*.log
+*.tmp
+
+# ======================
+# Results (optional)
+# ======================
+results/*.csv
+
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
